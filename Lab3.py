@@ -48,8 +48,4 @@ for i in range(1,11):
     else:
        print("if and elif not working!")
 
-Control statments in python
-1. break
-2. continue
-3. pass
 
